@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.pytest_cache/
+.mypy_cache/
+
+# Local, private runtime state
+data/*.db
+data/cache/*
+!data/cache/.gitkeep
+data/chroma/*
+!data/chroma/.gitkeep
+logs/*.jsonl
+!logs/.gitkeep

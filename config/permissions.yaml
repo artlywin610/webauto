@@ -1,0 +1,10 @@
+# Edit this file directly. Tier 1 approvals may be remembered only after the
+# explicit terminal response "always allow this". Tier 2 actions are never
+# persisted and must be confirmed for every invocation.
+# These names map to modules in jarvis/plugins/. Adding one permits Tier 1
+# session approvals for opening it; unknown/unlisted apps remain Tier 2.
+allowlisted_apps: []
+allowlisted_folders: []
+always_allow:
+  apps: []
+  folders: []
